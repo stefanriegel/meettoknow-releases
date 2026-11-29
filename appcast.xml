@@ -6,6 +6,15 @@
     <description>MeetToKnow beta updates</description>
     <language>en</language>
     <item>
+      <title>Version 2026.11.29</title>
+      <pubDate>Sun, 29 Nov 2026 02:47:03 GMT</pubDate>
+      <sparkle:version>3749</sparkle:version>
+      <sparkle:shortVersionString>2026.11.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/stefanriegel/meettoknow-releases/releases/tag/v2026.11.29</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/stefanriegel/meettoknow-releases/releases/download/v2026.11.29/MeetToKnow-2026.11.29.dmg" length="43183349" type="application/octet-stream" sparkle:edSignature="uMTv0zL6xIKASCWF/Cr0pMBr0rOQJhBhLt3ko4qlpMCxrXuPO4h6JIS3Xz0f9rbZX+Y6GojWDp6pHi1z7RXCCA==" />
+    </item>
+    <item>
       <title>Version 2026.11.28</title>
       <pubDate>Sat, 28 Nov 2026 03:00:06 GMT</pubDate>
       <sparkle:version>3506</sparkle:version>
