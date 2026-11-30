@@ -43,7 +43,7 @@ Version: 2026.11.10
 - **Auto-stop after a call** — 15 s after the call app releases the mic, cut back to the hang-up; **Keep Recording** to continue
 - Auto-Record, calendar reminders
 - Live text and quick notes while recording
-- On-device transcription (Parakeet on the Neural Engine), speaker labels ("Me", "Speaker 1", …), renaming
+- On-device transcription (Parakeet on the Neural Engine), speaker labels ("Me", "Speaker 1", …; pyannote community-1 on Core ML, Neural Engine), renaming
 - Summaries (templates, meeting language): on-device, server, or `claude`/`gemini` command line
 - Chat with citations, on-device or server
 - Link a meeting to a calendar event (row menu)
